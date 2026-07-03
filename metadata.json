@@ -1,0 +1,6 @@
+{
+  "name": "MP Congress Spokesperson Tracker",
+  "description": "A campaign management and tracking app for the MP Congress Committee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
